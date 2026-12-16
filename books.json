@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ai-smart-study-bn",
+    "title": "AI Smart Study & Parenting (বাংলা সংস্করণ)",
+    "subtitle": "১২০ পাতা • গল্প, কেস স্টাডি ও ৩০টি সেফ AI টিউটর কৌশল",
+    "price": 149,
+    "cover": "covers/ai-smart-study-cover.jpg",
+    "r2_pdf_key": "Srinika_AI_Smart_Learning_Parenting_120P_BN.pdf"
+  },
+  {
+    "id": "ai-smart-study-en",
+    "title": "AI Smart Study & Parenting (All-India English)",
+    "subtitle": "120 Pages • Stories, Case Studies & Safe AI Playbook",
+    "price": 199,
+    "cover": "covers/ai-smart-study-cover.jpg",
+    "r2_pdf_key": "Srinika_AI_Smart_Learning_Parenting_120P_EN.pdf"
+  },
+  {
+    "id": "ai-smart-study-hi",
+    "title": "AI Smart Study & Parenting (ऑल-इंडिया हिंदी)",
+    "subtitle": "120 पृष्ठ • कहानियां, केस स्टडी और 30 सेफ AI टिप्स",
+    "price": 149,
+    "cover": "covers/ai-smart-study-cover.jpg",
+    "r2_pdf_key": "Srinika_AI_Smart_Learning_Parenting_120P_HI.pdf"
+  }
+]
